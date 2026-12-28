@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astramile hexacopter: whole-system 3D, flowchart and workflow</title>
-<meta name="claude:search" content="Astramile hexacopter interactive 3D model, system flowchart, ML workflow, telemetry format, communication protocols, Pixhawk 6X Pro PX4, Jetson Orin NX, ESP32 battery sensors, RealSense D455, ground station and dashboard">
+<title>IDMMS hexacopter: whole-system 3D, flowchart and workflow</title>
+<meta name="claude:search" content="IDMMS hexacopter interactive 3D model, system flowchart, ML workflow, telemetry format, communication protocols, Pixhawk 6X Pro PX4, Jetson Orin NX, ESP32 battery sensors, RealSense D455, ground station and dashboard">
 <style>
 :root{color-scheme:light dark;
  --bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e7ecef);--muted:light-dark(#56616b,#9db0bb);
@@ -166,7 +166,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 <body>
 <div class="wrap">
 <div class="rule"></div>
-<h1>Astramile hexacopter: the whole system</h1>
+<h1>IDMMS hexacopter: the whole system</h1>
 <p class="lede">Everything in the drone, the radios, the ground station and the dashboard, in three linked views. In the 3D view, press <b>Drone</b> to walk through every part step by step. The flowchart shows who talks to whom and over which protocol. The workflow follows one mission from choosing an ML model on the dashboard to the logs afterwards. The aircraft stays in one place in every view: nothing here shows it flying from point to point. Not part of this build: radar, LiDAR, thermal or RGB gimbal, optical flow, rangefinder, wind sensor and the IP video datalink.</p>
 
 <nav class="tabs" role="tablist" aria-label="Views">
@@ -224,7 +224,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:6px}
   <button class="btn" id="trAll">Show all</button>
   <button class="btn" id="trNone">Collapse</button>
  </div>
- <div class="mm" id="mm" role="group" aria-label="Mind map of the Astramile hexacopter system">
+ <div class="mm" id="mm" role="group" aria-label="Mind map of the IDMMS hexacopter system">
   <div class="vp" id="mmVp"><svg class="lk" id="mmLk" aria-hidden="true"></svg></div>
   <span class="mmhint">Drag to move · Ctrl + scroll to zoom</span>
   <div class="mmtools">
@@ -357,7 +357,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:6px}
     "stream_live": ["detections_summary", "battery", "health"]
   }]
 }</pre>
- <p class="note">Example values only. The model file itself is copied to the Jetson NVMe before flight. Its version and checksum are checked by the supervisor, which matches Module 35 (onboard AI model deployment) in the Astramile specification.</p>
+ <p class="note">Example values only. The model file itself is copied to the Jetson NVMe before flight. Its version and checksum are checked by the supervisor, which matches Module 35 (onboard AI model deployment) in the IDMMS specification.</p>
 </section>
 
 <!-- ============ DATA ============ -->
@@ -558,7 +558,7 @@ Frame   Hexa X         CA_AIRFRAME = Multirotor, 6 motors (set in the Airframe /
  </ul>
 
  <h2 id="d-src">Sources used</h2>
- <p class="note">From your zip: Hexacopter Hardware BOM and Datasheet Reference; Drone Component Specs; hardware for drone master.xlsx; specs.docx; UAV Jetson-FC Architecture, ML Pipeline and GCS Telemetry Guide; UAV Architecture (MAVROS, ML pipeline, port config, GCS telemetry); AI-Enabled Defense and Surveillance UAV System Architecture; Astramile Module 27 Battery and IFF Status Integration Workflow; Astramile Module 27, IFF and Telemetry Implementation Guide; India Defence Hexacopter compliance guide; battery and predictive-maintenance dataset READMEs; STL part list (stls folder). Also used: the Astramile Project Specification, the Module 27 PDF, and your renders, sketch, mind map and architecture diagram.</p>
+ <p class="note">From your zip: Hexacopter Hardware BOM and Datasheet Reference; Drone Component Specs; hardware for drone master.xlsx; specs.docx; UAV Jetson-FC Architecture, ML Pipeline and GCS Telemetry Guide; UAV Architecture (MAVROS, ML pipeline, port config, GCS telemetry); AI-Enabled Defense and Surveillance UAV System Architecture; IDMMS Module 27 Battery and IFF Status Integration Workflow; IDMMS Module 27, IFF and Telemetry Implementation Guide; India Defence Hexacopter compliance guide; battery and predictive-maintenance dataset READMEs; STL part list (stls folder). Also used: the IDMMS Project Specification, the Module 27 PDF, and your renders, sketch, mind map and architecture diagram.</p>
 </section>
 </div>
 
@@ -1071,7 +1071,7 @@ map.addEventListener("click", e=>{
 document.addEventListener("click", e=>{ const b = e.target.closest("[data-go3d]"); if(!b) return; history.replaceState(null,"","#3d"); showTab("3d"); setTimeout(()=>selectPart(b.dataset.go3d), 60); });
 
 /* ================= MIND MAP ================= */
-const TREE = ["Astramile Hexacopter System Architecture, Hardware & Battery Management","Pixhawk 6X Pro + PX4 · Jetson Orin NX · ESP32 sensor node · 433 MHz telemetry · GCS and dashboard",[
+const TREE = ["IDMMS Hexacopter System Architecture, Hardware & Battery Management","Pixhawk 6X Pro + PX4 · Jetson Orin NX · ESP32 sensor node · 433 MHz telemetry · GCS and dashboard",[
  ["Fully Built Drone Platform & Inbuilt Hardware","the airframe as built, and everything inside the flight controller",[
   ["Flight Controller: Holybro Pixhawk 6X Pro","runs PX4; the only unit that commands the motors",[
    ["Built inside the Pixhawk","",[
